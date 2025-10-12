@@ -1,6 +1,7 @@
 import os
 from flask import Flask, render_template
 
+
 def create_app(test_config=None):
     # create and configure the app
     app = Flask(__name__, instance_relative_config=True)
@@ -21,9 +22,7 @@ def create_app(test_config=None):
     except OSError:
         pass
 
-    # a simple page
-    @app.route('/')
-    def accueil():
-        return render_template('accueil.html')
+    from . import welcome
+    app.register_blueprint(welcome.bp)
 
     return app

@@ -16,3 +16,9 @@ Create a config.py file in the flaskr folder (optional)
 ```bash
 flask --app flaskr run
 ```
+
+For development
+
+```bash
+flask --app flaskr run --debug
+```

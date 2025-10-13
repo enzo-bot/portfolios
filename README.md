@@ -20,16 +20,25 @@ py -3 -m venv .venv
 pip install -r requirements.txt
 ```
 
-## How to run
+## How to setup
 
-Create a config.py file in the flaskr folder (optional)
+Create a new database file
 
 ```bash
-flask --app flaskr run
+flask --app blog init-db
+```
+
+OR add an already existing file in the instance folder: ```instance/blog.sqlite```
+
+## How to run
+
+```bash
+flask --app blog run
 ```
 
 For development
 
 ```bash
-flask --app flaskr run --debug
+flask --app blog init-db
+flask --app blog run --debug
 ```

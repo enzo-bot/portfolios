@@ -1,0 +1,1 @@
+DATABASE='instance/blog.sqlite'
